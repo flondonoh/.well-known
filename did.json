@@ -1,0 +1,25 @@
+{
+  "@context":[
+    "https://www.w3.org/ns/did/v1",
+    "https://w3id.org/security/suites/jws-2020/v1"
+  ],
+  "id": "did:web:flondonoh.github.io:gaiax_technicaladvisor_exercise",
+  "verificationMethod": [
+    {
+      "@context":"https://w3c-ccg.github.io/lds-jws2020/contexts/v1/",
+      "id": "did:web:flondonoh.github.io:gaiax_technicaladvisor_exercise#X509-JWK2020",
+      "type": "JsonWebKey2020",
+      "controller": "did:web:flondonoh.github.io:gaiax_technicaladvisor_exercise",
+      "publicKeyJwk": {
+        "kty": "RSA",
+        "n": "lqTk3Jq838M0D4Iskmw6hJcDNcIYMu0vnt-CNRem66BcGnTJq00GRRZMjrq5gd_G5XxVrhMByb5p0F_muBJBgflxWZV4irtj3zTXlzsUmdX8j8vJoAnxq7JXKliP89z8O1856OJb0o2OV7Fz4F03JUSrmzsuNWwZcu_n5eI0u0KW-gMPfsmWrD5KNsKWi34uOPYSwAHt5ohtBi-dfyz1kq499TIe6-Hkd3Xjz9_O7Ewn7nyuqmfIVBOG7ugRjajN0QbRS40L1qat9QFDv7L6uee1PCHLU-QtIJ018g8bE1spiXCE4D-_kssyOb1OvBkLAh1LgEsy7z3V0TT8CWlSyQ",
+        "e": "AQAB",
+        "alg":"RS256",
+        "x5u": "https://flondonoh.github.io/gaiax_technicaladvisor_exercise/.well-known/x509Certificate.pem"
+      }
+    }
+  ],
+  "assertionMethod":[
+      "did:web:flondonoh.github.io:gaiax_technicaladvisor_exercise#X509-JWK2020"
+   ]
+}
