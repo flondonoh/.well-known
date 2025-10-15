@@ -12,7 +12,7 @@
       "controller": "did:web:flondonoh.github.io",
       "publicKeyJwk": {
         "kty": "RSA",
-        "n": "lqTk3Jq838M0D4Iskmw6hJcDNcIYMu0vnt-CNRem66BcGnTJq00GRRZMjrq5gd_G5XxVrhMByb5p0F_muBJBgflxWZV4irtj3zTXlzsUmdX8j8vJoAnxq7JXKliP89z8O1856OJb0o2OV7Fz4F03JUSrmzsuNWwZcu_n5eI0u0KW-gMPfsmWrD5KNsKWi34uOPYSwAHt5ohtBi-dfyz1kq499TIe6-Hkd3Xjz9_O7Ewn7nyuqmfIVBOG7ugRjajN0QbRS40L1qat9QFDv7L6uee1PCHLU-QtIJ018g8bE1spiXCE4D-_kssyOb1OvBkLAh1LgEsy7z3V0TT8CWlSyQ",
+        "n": "yvVeQBU0GPBWVZcMg5jIt1PWsZhxsmKRDA80-C7d32OIPyji93s7ctTHe5OU24bLxCm7jRR9WeX_VZEnOjvT-sOYDHHyNiFdHt_t5hh8yl9BuxZKUJYS6tQES_xA1otILP01EVoO5xtg6VKU1Io0j1IfvpwXAKymaeEbqFiwIsO7KkCDlUk0x8zvqezWUgyUYVM-eJhKdhVPwndb--NN1Vohkfi0S9ZLW79RNkXXX3exLR079wl_xzH4EJKbYNunEqYCGAhKiRzYlwFDkI8S8zsXW7KzHJNHRMUjd08SZMIsFTXp23gLhOHsaP4N4aUBi8qwR46ZeVJVGHSHeqJMPw",
         "e": "AQAB",
         "alg":"RS256",
         "x5u": "https://flondonoh.github.io/.well-known/x509Certificate.pem"
