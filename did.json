@@ -6,7 +6,6 @@
   "id": "did:web:flondonoh.github.io",
   "verificationMethod": [
     {
-      "@context":"https://w3c-ccg.github.io/lds-jws2020/contexts/v1/",
       "id": "did:web:flondonoh.github.io#X509-JWK2020",
       "type": "JsonWebKey2020",
       "controller": "did:web:flondonoh.github.io",
