@@ -1,5 +1,5 @@
 {
-  "@context":[
+  "@context": [
     "https://www.w3.org/ns/did/v1",
     "https://w3id.org/security/suites/jws-2020/v1"
   ],
@@ -11,14 +11,14 @@
       "controller": "did:web:flondonoh.github.io",
       "publicKeyJwk": {
         "kty": "RSA",
-        "n": "666LR2al4iMIklAg6DWc7vc6xbvOpw8-6T_g9Z-OVrmHW-YdEx9PKynE8dTY56RSlvcGFHlREujQaEad6SK0lRhFwfwqFdS4oksPDDUzyL9tRWhOtaLbG-aDV5D-hkKwTXexKTNjLJFB32LrquSqH9t7gp9KaEtwmUwfxQ9VmnkWim6raaUkQUGQ5fKlmytdQVIul2MISrAvgCIWgQstzCyHYeMZ1N7e5rCbqJFC-C4SjxakBg-Bo39gWyZ3Me9Zbh979I8APr_ZJbKOOS_CTZ4UU_UxzHyyPv1rclWbnfJTay54gKSdj8y-lRcp2iWpQvUwUjhAvPyH9WG_ShS_yw",
+        "n": "jfUKJE9KsW8ssH4k440LI422_SIxa2VUiTI_tpI2sIif0HODNWzdhZ6P-6AhgmJE3XuOWfu9cM9n0B9edi6Q3CETe5VDNabEXSanoEb7Pbz7RiPgQIxShbADkE5ztkdsNccyGOmpqyz7OLDZnVvni39hJzwrM4oMpIoBPLAnRLP1lMsrgP1zXSQPjhceePEl9HXPWakLKTNVG1yuFGi2rDfkj-UeeiuCqzrGtJk7ysZMg1fGeUqk7kfz1K453XrzL6wrr9ART6b1HrL1Acpp-9_9hp7oXb_iXgZlyKMAPFSSrQLCrv96KcJc_CXWCkKnNa8ROnTlSjmyGR4jK1ucvQ",
         "e": "AQAB",
-        "alg":"RS256",
-        "x5u": "https://flondonoh.github.io/.well-known/x509Certificate.pem"
-      }
+        "alg": "RS256"
+      },
+      "x5u": "https://flondonoh.github.io/.well-known/x509Certificate.pem"
     }
   ],
-  "assertionMethod":[
-      "did:web:flondonoh.github.io#X509-JWK2020"
-   ]
+  "assertionMethod": [
+    "did:web:flondonoh.github.io#X509-JWK2020"
+  ]
 }
