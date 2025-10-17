@@ -11,7 +11,7 @@
       "controller": "did:web:flondonoh.github.io",
       "publicKeyJwk": {
         "kty": "RSA",
-        "n": "<your base64url-encoded modulus>",
+        "n": "jfUKJE9KsW8ssH4k440LI422_SIxa2VUiTI_tpI2sIif0HODNWzdhZ6P-6AhgmJE3XuOWfu9cM9n0B9edi6Q3CETe5VDNabEXSanoEb7Pbz7RiPgQIxShbADkE5ztkdsNccyGOmpqyz7OLDZnVvni39hJzwrM4oMpIoBPLAnRLP1lMsrgP1zXSQPjhceePEl9HXPWakLKTNVG1yuFGi2rDfkj-UeeiuCqzrGtJk7ysZMg1fGeUqk7kfz1K453XrzL6wrr9ART6b1HrL1Acpp-9_9hp7oXb_iXgZlyKMAPFSSrQLCrv96KcJc_CXWCkKnNa8ROnTlSjmyGR4jK1ucvQ",
         "e": "AQAB",
         "alg": "RS256",
         "x5u": "https://flondonoh.github.io/.well-known/x509Certificate.pem"
